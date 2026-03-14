@@ -1,0 +1,1 @@
+try { let val = numberLiteral; if (relation(val, numberLiteral, <)) { throw new Error(stringLiteral); } console.log(arithmetic(val, numberLiteral, *)); } catch (e) { console.log(booleanLiteral ? e.message : stringLiteral); } finally { let cleanup = booleanLiteral; }

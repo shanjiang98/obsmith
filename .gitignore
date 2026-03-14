@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+/obfuscators
+/generated_programs
+/delete_all.sh
+/results/
+*.pdf
+.claude/

@@ -1,0 +1,2 @@
+function recursiveFunc(n) { if (relation(n, numberLiteral, <=)) { return booleanLiteral; } return logic(recursiveFunc(arithmetic(n, numberLiteral, -)), booleanReference, ||); }
+let start = numberLiteral; let result = recursiveFunc(start); console.log(result);

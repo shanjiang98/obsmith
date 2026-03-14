@@ -1,0 +1,2 @@
+let strArr = [stringLiteral, stringLiteral];
+strArr.forEach((item) => { if (relation(item.length, numberLiteral, >)) { console.log(arithmetic(item.length, numberLiteral, +)); } else { console.log(logic(booleanLiteral, item === stringLiteral, ||)); } });

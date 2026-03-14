@@ -1,0 +1,2 @@
+let promise = new Promise((resolve, reject) => { if (booleanLiteral) { resolve(numberLiteral); } else { reject(stringLiteral); } });
+promise.then((val) => { console.log(arithmetic(val, numberLiteral, *)); }).catch((err) => { console.log(err); });

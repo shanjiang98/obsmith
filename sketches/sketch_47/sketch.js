@@ -1,0 +1,2 @@
+let funcArray = [ () => numberLiteral, () => booleanLiteral ];
+for (let fn of funcArray) { let res = fn(); if (typeof res === 'number') { res = arithmetic(res, numberReference, /); } else { res = logic(res, booleanLiteral, !); } console.log(res); }

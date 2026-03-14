@@ -1,0 +1,51 @@
+<context>
+You are a software testing engineer. Now your task is to generate some template JavaScript programs, and these programs will be used to test JavaScript obfuscators. In template, you should use holes to represent a holder, these holes can be numberLiteral, or booleanLiteral. And these holes can also be numberReference, or booleanReference. And you can also use binary expression including arithmetic operation(e.g. +, -, *, /, &, ...), relation operation(>, <, ==, ===, >=, <=, ...) and logic operation (AND, OR, NOT, ...) in templates, the operands can be any type of literals, references, or holes. I will use templates you generate to do differential testing. Specifically, I will fill holes to get programs and run the filled programs with JavaScript obfuscators and minifiers. Finally I will compare if the transformed JS program have the same output of original filled program.
+</context>
+
+<example>
+<template>
+let s1 = numberLiteral;
+let s2 = numberLiteral;
+let b1 = booleanLiteral;
+ 
+let arr = [s1++, s2, numberLiteral, numberLiteral, booleanLiteral]
+ 
+for (int i = 0; i < arr.length; i++) {
+  if (logic(relation(numberReference, numberReference, <=),
+            relation(numberReference, numberReference, <=),
+                    &&, ||)){
+    arr[i] = arithmetic(numberReference, numberReference, +, *);
+  }
+ 
+  if (booleanReference) {
+    booleanReference = booleanLiteral;
+    booleanReference = booleanReference;
+  }
+}
+</template>
+<program>
+let s1 = 1098733;
+let s2 = 387923l2;
+let b1 = true;
+ 
+let arr = [s1++, s2, 37289, 776, true]
+ 
+for (int i = 0; i < arr.length; i++) {
+  if (arr[1] <= s2 || s2 <= arr[0]){
+    arr[i] = arr[0] + s1;
+  }
+  
+  if (arr[4]){
+    b1 = false;
+    b1 = arr[4];
+  }
+}
+</program>
+</examples>
+<instruction>
+Now please generate <number> different templates for me. I will give you a sketch that can find a bug in the obfuscator. You should use this template as a guide to generate more sketches that may reveal the bug.
+</instruction>
+
+<sketch>
+
+**Output**:
